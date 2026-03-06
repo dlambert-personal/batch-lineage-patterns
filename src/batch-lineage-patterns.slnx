@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="filehelpers-examples.Tests/filehelpers-examples.Tests.csproj" />
+  <Project Path="filehelpers-examples/filehelpers-examples.csproj" />
+</Solution>

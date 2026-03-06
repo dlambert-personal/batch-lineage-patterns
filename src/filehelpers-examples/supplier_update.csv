@@ -1,0 +1,101 @@
+partId,vendorName,partName,supplierPrice,availableQty
+1,VendorA,Brake Pad,11.00,120
+2,VendorB,Oil Filter,7.50,210
+3,VendorC,Air Filter,8.30,160
+4,VendorA,Spark Plug,3.60,520
+5,VendorB,Timing Belt,24.00,85
+6,VendorC,Brake Rotor,43.00,65
+7,VendorA,Fuel Pump,53.00,42
+8,VendorB,Water Pump,28.50,75
+9,VendorC,Radiator,78.00,35
+10,VendorA,Headlight Assembly,58.00,28
+11,VendorB,Tail Light,19.00,45
+12,VendorC,Alternator,108.00,18
+13,VendorA,Starter Motor,93.00,12
+14,VendorB,Brake Caliper,34.00,78
+15,VendorC,Clutch Kit,73.00,22
+16,VendorA,Transmission Mount,21.00,95
+17,VendorB,Engine Mount,17.50,125
+18,VendorC,Control Arm,39.00,55
+19,VendorA,Shock Absorber,24.00,68
+20,VendorB,Strut Assembly,54.00,33
+21,VendorC,Drive Shaft,83.00,24
+22,VendorA,CV Joint,14.00,145
+23,VendorB,Wheel Bearing,11.00,165
+24,VendorC,Fuel Injector,58.00,58
+25,VendorA,Oxygen Sensor,44.00,72
+26,VendorB,Mass Air Flow Sensor,49.00,42
+27,VendorC,Ignition Coil,17.00,135
+28,VendorA,Camshaft Position Sensor,19.00,115
+29,VendorB,Crankshaft Position Sensor,21.00,108
+30,VendorC,Throttle Body,73.00,27
+31,VendorA,EGR Valve,27.00,62
+32,VendorB,PCV Valve,9.00,185
+33,VendorC,Brake Hose,11.00,155
+34,VendorA,Radiator Hose,7.50,145
+35,VendorB,Thermostat,9.00,165
+36,VendorC,Pressure Sensor,32.00,92
+37,VendorA,Fog Light,24.00,52
+38,VendorB,Hood Latch,14.00,72
+39,VendorC,Door Handle,4.75,205
+40,VendorA,Mirror Assembly,34.00,48
+41,VendorB,Windshield Wiper,6.50,255
+42,VendorC,Airbag Sensor,84.00,22
+43,VendorA,Seat Belt,11.00,185
+44,VendorB,Floor Mat,19.00,125
+45,VendorC,Sun Visor,9.50,145
+46,VendorA,Glove Box Latch,4.00,165
+47,VendorB,Door Seal,5.50,155
+48,VendorC,Trunk Latch,7.00,132
+49,VendorA,Wheel Nut,1.20,510
+50,VendorB,Wheel Bolt,1.05,490
+51,VendorC,Tie Rod End,14.00,95
+52,VendorA,Ball Joint,11.00,102
+53,VendorB,Control Module,118.00,18
+54,VendorC,GPS Antenna,49.00,62
+55,VendorA,Head Gasket,39.00,27
+56,VendorB,Valve Cover,29.00,38
+57,VendorC,Oil Pan,27.00,42
+58,VendorA,Intake Manifold,73.00,23
+59,VendorB,Exhaust Manifold,63.00,20
+60,VendorC,Catalytic Converter,148.00,11
+61,VendorA,Muffler,44.00,24
+62,VendorB,Fuel Tank,118.00,14
+63,VendorC,Fuel Cap,7.75,175
+64,VendorA,Gas Door,14.00,82
+65,VendorB,Hose Clamp,0.45,1020
+66,VendorC,Gasket Set,19.00,62
+67,VendorA,Thermostat Housing,11.00,92
+68,VendorB,Oil Cooler,39.00,32
+69,VendorC,Heater Core,54.00,27
+70,VendorA,Blower Motor,33.00,42
+71,VendorB,AC Compressor,118.00,17
+72,VendorC,Expansion Valve,21.00,82
+73,VendorA,Drive Belt,17.00,112
+74,VendorB,Fan Belt,16.00,118
+75,VendorC,Pulley,11.00,132
+76,VendorA,Wheel Spacer,24.00,52
+77,VendorB,Hub Cap,4.50,305
+78,VendorC,Floor Pan,198.00,6
+79,VendorA,Crossmember,148.00,12
+80,VendorB,Radiator Support,88.00,14
+81,VendorA,Nonexistent Part,50.00,10
+82,VendorB,Another Next Part,60.00,8
+83,VendorC,Extra Item,30.00,20
+84,VendorA,Future Part,25.00,15
+85,VendorB,Phantom Part,70.00,5
+86,VendorC,Imaginary Part,15.00,25
+87,VendorA,Unavailable Part,40.00,18
+88,VendorB,Missing Part,55.00,12
+89,VendorC,Ghost Item,20.00,30
+90,VendorA,Lost Part,65.00,7
+91,VendorB,No Match,18.00,40
+92,VendorC,Unknown,22.00,35
+93,VendorA,InvalidMatch,13.00,50
+94,VendorB,Outlier,27.00,14
+95,VendorC,Unlisted,33.00,16
+96,VendorA,"Bad,Name",23.00,20
+97,VendorB,Too,Many,Fields,34.00,22,EXTRA
+98,VendorC,MissingPrice,,25
+99,VendorA,MissingField,44.00
+100,VendorB,Unclosed"Quote,12.00,5
